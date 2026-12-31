@@ -1,0 +1,6 @@
+# 가짜 장치(tests/conftest.py 의 search_app)에서 돌아가는 예시 시나리오
+name: 검색 후 상세 열기
+tap 검색
+wait 서울역 timeout=3
+tap 서울역
+expect 경로 안내

@@ -1,0 +1,11 @@
+앱 시작
+9:59:59.900 BEGIN search
+10:00:00.250 END search
+자동완성 때문에 검색 쌍이 한 번 더 찍힌다
+10:00:01.000 BEGIN search
+10:00:01.620 END search
+10:00:05.000 BEGIN route
+10:00:07.400 END route
+10:00:10.000 FPS map value=58.4
+10:00:11.000 FPS map value=60.1
+10:00:12.000 FPS cluster value=29.7
